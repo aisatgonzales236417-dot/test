@@ -24,17 +24,17 @@ const CONFIG = {
 
   // Gallery tiles: gradient + emoji placeholders. Add `image: "path.jpg"` for real photos.
   gallery: [
-    { label: "Adult pool",        emoji: "🏊", image: ["3.jpg"] },
-    { label: "Kiddie pool",       emoji: "🛟", image: ["12.jpg"] },
-    { label: "Play Ground",     emoji: "🎉", colors: ["#f2a65a", "#d9683b"] },
-    { label: "Dining area",       emoji: "🍽️", image: ["9.jpg"] },
-    { label: "Kitchen",           emoji: "🍳", image: ["8.jpg"] },
-    { label: "Workspace",  emoji: "🎱", colors: ["#3d7a5c", "#1f4d3a"] },
-    { label: "Bedroom",           emoji: "🛏️", image: ["6.jpg"] },
-    { label: "Videoke room",      emoji: "🎤", image: ["4.jpg"] },
-    { label: "Garden view",       emoji: "🌴", image: ["13.jpg"] },
-    { label: "Window view",   emoji: "♨️", image: ["14.jpg"] },
-    { label: "Parking area",      emoji: "🚗", colors: ["#7b8794", "#46515e"] },
+    { label: "Adult pool",        emoji: "🏊", image: ["Hottt/IMG_20261208_113454_062.webp"] },
+    { label: "Kiddie pool",       emoji: "🛟", image: ["Hottt/IMG_20261208_113716_525(1).webp"] },
+    { label: "Play Ground",     emoji: "🎉", image: ["Hottt/IMG_20261208_113632_914.webp"] },
+    { label: "Dining area",       emoji: "🍽️", image: ["Hottt/IMG_20261208_113849_757.webp"] },
+    { label: "Kitchen",           emoji: "🍳", image: ["Hottt/IMG_20261208_113839_291.webp"] },
+    { label: "Workspace",  emoji: "🎱", image: ["Hottt/IMG_20261208_113813_411.webp"] },
+    { label: "Bedroom",           emoji: "🛏️", image: ["Hottt/IMG_20261208_113735_450.webp"] },
+    { label: "Videoke room",      emoji: "🎤", image: ["Hottt/IMG_20261208_114007_688.webp"] },
+    { label: "Garden view",       emoji: "🌴", image: ["Hottt/IMG_20261208_113726_668.webp"] },
+    { label: "Window view",   emoji: "♨️", image: ["Hottt/IMG_20261208_113945_645.webp"] },
+    { label: "Parking area",      emoji: "🚗", image: ["Hottt/IMG_20261208_113919_372.webp"] },
     { label: "Evening lights",    emoji: "🌙", colors: ["#2c3e7a", "#101a3f"] }
   ]
 };
